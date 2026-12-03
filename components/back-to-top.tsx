@@ -1,13 +1,16 @@
 "use client";
 
+import { useI18n } from "./i18n";
+
 export function BackToTop() {
+  const { t } = useI18n();
   return (
     <button
       type="button"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       className="group inline-flex cursor-pointer items-center gap-2 text-[13px] font-medium text-muted transition-colors duration-300 hover:text-fg"
     >
-      Back to top
+      {t("footer.top")}
       <svg
         viewBox="0 0 24 24"
         width="14"

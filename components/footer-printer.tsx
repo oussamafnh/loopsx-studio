@@ -2,20 +2,21 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "framer-motion";
-import { renderPattern, type Loop } from "@/lib/render";
-
-type Item = { id: number; name: string; loops: Loop[] };
+import { useI18n } from "./i18n";
+import { renderPattern } from "@/lib/render";
+import type { Pattern } from "@/lib/patterns";
 
 const N = 6;
 
-export function FooterPrinter({ items }: { items: Item[] }) {
+export function FooterPrinter({ items }: { items: Pattern[] }) {
+  const { name } = useI18n();
   const reduced = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { margin: "-60px" });
   const [index, setIndex] = useState(0);
   const [step, setStep] = useState(999);
   const item = items[index];
-  const rows = useMemo(() => renderPattern(item.loops, N, "*"), [item]);
+  const rows = useMemo(() => renderPattern(item, N, "*"), [item]);
 
   useEffect(() => {
     if (reduced) {
@@ -49,8 +50,8 @@ export function FooterPrinter({ items }: { items: Item[] }) {
   return (
     <div ref={ref} className="overflow-hidden rounded-card border border-line bg-surface/40">
       <div className="flex items-center justify-between gap-4 border-b border-line px-5 py-3">
-        <span className="label">{item.name}</span>
-        <span className="label tabular-nums normal-case text-fg">{current ? `i = ${current.i}` : "i = –"}</span>
+        <span className="label">{name(item)}</span>
+        <span className="label tabular-nums normal-case text-fg">{current ? `i = ${current.i}` : "i = -"}</span>
       </div>
       <div className="flex min-h-[290px] items-center justify-center px-5 py-8">
         <pre aria-hidden className="font-mono text-[17px] leading-[1.3] text-fg">

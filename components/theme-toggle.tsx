@@ -1,29 +1,65 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
+
+type VT = Document & { startViewTransition?: (cb: () => void) => { ready: Promise<void>; finished: Promise<void> } };
 
 export function ThemeToggle() {
   const [theme, setTheme] = useState<"light" | "dark" | null>(null);
+  const btn = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
   }, []);
 
-  function toggle() {
+  async function toggle() {
     const next = theme === "dark" ? "light" : "dark";
-    document.documentElement.dataset.theme = next;
+    const root = document.documentElement;
+    const apply = () => {
+      root.dataset.theme = next;
+      setTheme(next);
+      try {
+        localStorage.setItem("theme", next);
+      } catch {}
+    };
+
+    const doc = document as VT;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!doc.startViewTransition || reduced || !btn.current) {
+      apply();
+      return;
+    }
+
+    const rect = btn.current.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+
+    root.classList.add("theme-switching");
+    const vt = doc.startViewTransition(() => {
+      flushSync(apply);
+    });
+
     try {
-      localStorage.setItem("theme", next);
-    } catch {}
-    setTheme(next);
+      await vt.ready;
+      root.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+        { duration: 700, easing: "cubic-bezier(0.4, 0, 0.2, 1)", pseudoElement: "::view-transition-new(root)" },
+      );
+      await vt.finished;
+    } finally {
+      root.classList.remove("theme-switching");
+    }
   }
 
   return (
     <button
+      ref={btn}
       type="button"
       onClick={toggle}
       aria-label="Toggle theme"
-      className="relative flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-line text-fg transition-colors duration-300 hover:border-line-strong hover:bg-surface"
+      className="relative flex h-9 w-9 cursor-pointer items-center justify-center rounded-ui border border-line text-fg transition-colors duration-300 hover:border-line-strong hover:bg-surface"
     >
       <svg
         viewBox="0 0 24 24"

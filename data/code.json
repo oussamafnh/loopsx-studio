@@ -1829,5 +1829,1330 @@
         }
       ]
     }
+  },
+  "24": {
+    "pseudocode-en": {
+      "text": "Algorithm Butterfly\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to 2 * n - 1 do\n        For j from 1 to 2 * n do\n            If (i <= n AND (j <= i OR j > 2 * n - i)) OR (i > n AND (j <= 2 * n - i OR j > i)) Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme Butterfly\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à 2 * n - 1 faire\n        Pour j de 1 à 2 * n faire\n            Si (i <= n ET (j <= i OU j > 2 * n - i)) OU (i > n ET (j <= 2 * n - i OU j > i)) Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++) {\n            for (int j = 1; j <= 2 * n; j++) {\n                if ((i <= n && (j <= i || j > 2 * n - i)) || (i > n && (j <= 2 * n - i || j > i))) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= 2 * n - 1; i++) {\n        for (int j = 1; j <= 2 * n; j++) {\n            if ((i <= n && (j <= i || j > 2 * n - i)) || (i > n && (j <= 2 * n - i || j > i))) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++)\n        {\n            for (int j = 1; j <= 2 * n; j++)\n            {\n                if ((i <= n && (j <= i || j > 2 * n - i)) || (i > n && (j <= 2 * n - i || j > i)))\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row = \"\";\n  for (let j = 1; j <= 2 * n; j++) {\n    if ((i <= n && (j <= i || j > 2 * n - i)) || (i > n && (j <= 2 * n - i || j > i))) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= 2 * n; j++) {\n    if ((i <= n && (j <= i || j > 2 * n - i)) || (i > n && (j <= 2 * n - i || j > i))) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "25": {
+    "pseudocode-en": {
+      "text": "Algorithm HollowButterfly\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to 2 * n - 1 do\n        For j from 1 to 2 * n do\n            If (i <= n AND (j = 1 OR j = i OR j = 2 * n - i + 1 OR j = 2 * n)) OR (i > n AND (j = 1 OR j = 2 * n - i OR j = i + 1 OR j = 2 * n)) Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme HollowButterfly\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à 2 * n - 1 faire\n        Pour j de 1 à 2 * n faire\n            Si (i <= n ET (j = 1 OU j = i OU j = 2 * n - i + 1 OU j = 2 * n)) OU (i > n ET (j = 1 OU j = 2 * n - i OU j = i + 1 OU j = 2 * n)) Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++) {\n            for (int j = 1; j <= 2 * n; j++) {\n                if ((i <= n && (j == 1 || j == i || j == 2 * n - i + 1 || j == 2 * n)) || (i > n && (j == 1 || j == 2 * n - i || j == i + 1 || j == 2 * n))) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= 2 * n - 1; i++) {\n        for (int j = 1; j <= 2 * n; j++) {\n            if ((i <= n && (j == 1 || j == i || j == 2 * n - i + 1 || j == 2 * n)) || (i > n && (j == 1 || j == 2 * n - i || j == i + 1 || j == 2 * n))) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++)\n        {\n            for (int j = 1; j <= 2 * n; j++)\n            {\n                if ((i <= n && (j == 1 || j == i || j == 2 * n - i + 1 || j == 2 * n)) || (i > n && (j == 1 || j == 2 * n - i || j == i + 1 || j == 2 * n)))\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row = \"\";\n  for (let j = 1; j <= 2 * n; j++) {\n    if ((i <= n && (j === 1 || j === i || j === 2 * n - i + 1 || j === 2 * n)) || (i > n && (j === 1 || j === 2 * n - i || j === i + 1 || j === 2 * n))) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= 2 * n; j++) {\n    if ((i <= n && (j === 1 || j === i || j === 2 * n - i + 1 || j === 2 * n)) || (i > n && (j === 1 || j === 2 * n - i || j === i + 1 || j === 2 * n))) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "26": {
+    "pseudocode-en": {
+      "text": "Algorithm XPattern\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to 2 * n - 1 do\n        For j from 1 to 2 * n - 1 do\n            If j = i OR j = 2 * n - i Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme XPattern\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à 2 * n - 1 faire\n        Pour j de 1 à 2 * n - 1 faire\n            Si j = i OU j = 2 * n - i Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++) {\n            for (int j = 1; j <= 2 * n - 1; j++) {\n                if (j == i || j == 2 * n - i) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= 2 * n - 1; i++) {\n        for (int j = 1; j <= 2 * n - 1; j++) {\n            if (j == i || j == 2 * n - i) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++)\n        {\n            for (int j = 1; j <= 2 * n - 1; j++)\n            {\n                if (j == i || j == 2 * n - i)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row = \"\";\n  for (let j = 1; j <= 2 * n - 1; j++) {\n    if (j === i || j === 2 * n - i) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= 2 * n - 1; j++) {\n    if (j === i || j === 2 * n - i) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "27": {
+    "pseudocode-en": {
+      "text": "Algorithm PlusSign\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to 2 * n - 1 do\n        For j from 1 to 2 * n - 1 do\n            If i = n OR j = n Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme PlusSign\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à 2 * n - 1 faire\n        Pour j de 1 à 2 * n - 1 faire\n            Si i = n OU j = n Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++) {\n            for (int j = 1; j <= 2 * n - 1; j++) {\n                if (i == n || j == n) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= 2 * n - 1; i++) {\n        for (int j = 1; j <= 2 * n - 1; j++) {\n            if (i == n || j == n) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++)\n        {\n            for (int j = 1; j <= 2 * n - 1; j++)\n            {\n                if (i == n || j == n)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row = \"\";\n  for (let j = 1; j <= 2 * n - 1; j++) {\n    if (i === n || j === n) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= 2 * n - 1; j++) {\n    if (i === n || j === n) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "28": {
+    "pseudocode-en": {
+      "text": "Algorithm Checkerboard\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n do\n        For j from 1 to n do\n            If (i + j) mod 2 = 0 Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme Checkerboard\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n faire\n        Pour j de 1 à n faire\n            Si (i + j) mod 2 = 0 Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++) {\n            for (int j = 1; j <= n; j++) {\n                if ((i + j) % 2 == 0) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= n; j++) {\n            if ((i + j) % 2 == 0) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int j = 1; j <= n; j++)\n            {\n                if ((i + j) % 2 == 0)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let j = 1; j <= n; j++) {\n    if ((i + j) % 2 === 0) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= n; j++) {\n    if ((i + j) % 2 === 0) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "29": {
+    "pseudocode-en": {
+      "text": "Algorithm HollowHourglass\nVariables\n    n, i, s, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n do\n        For s from 1 to i - 1 do\n            Write(\" \")\n        End For\n        For j from 1 to 2 * (n - i) + 1 do\n            If j = 1 OR j = 2 * (n - i) + 1 OR i = 1 Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\n\n    For i from 2 to n do\n        For s from 1 to n - i do\n            Write(\" \")\n        End For\n        For j from 1 to 2 * i - 1 do\n            If j = 1 OR j = 2 * i - 1 OR i = n Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 17
+        },
+        {
+          "outer": 20,
+          "from": 21,
+          "to": 31
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme HollowHourglass\nVariables\n    n, i, s, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n faire\n        Pour s de 1 à i - 1 faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 2 * (n - i) + 1 faire\n            Si j = 1 OU j = 2 * (n - i) + 1 OU i = 1 Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\n\n    Pour i de 2 à n faire\n        Pour s de 1 à n - i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 2 * i - 1 faire\n            Si j = 1 OU j = 2 * i - 1 OU i = n Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 17
+        },
+        {
+          "outer": 20,
+          "from": 21,
+          "to": 31
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++) {\n            for (int s = 1; s <= i - 1; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 2 * (n - i) + 1; j++) {\n                if (j == 1 || j == 2 * (n - i) + 1 || i == 1) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n\n        for (int i = 2; i <= n; i++) {\n            for (int s = 1; s <= n - i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 2 * i - 1; j++) {\n                if (j == 1 || j == 2 * i - 1 || i == n) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 16
+        },
+        {
+          "outer": 19,
+          "from": 20,
+          "to": 30
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n; i++) {\n        for (int s = 1; s <= i - 1; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 2 * (n - i) + 1; j++) {\n            if (j == 1 || j == 2 * (n - i) + 1 || i == 1) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    for (int i = 2; i <= n; i++) {\n        for (int s = 1; s <= n - i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 2 * i - 1; j++) {\n            if (j == 1 || j == 2 * i - 1 || i == n) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 18
+        },
+        {
+          "outer": 21,
+          "from": 22,
+          "to": 32
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int s = 1; s <= i - 1; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 2 * (n - i) + 1; j++)\n            {\n                if (j == 1 || j == 2 * (n - i) + 1 || i == 1)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n\n        for (int i = 2; i <= n; i++)\n        {\n            for (int s = 1; s <= n - i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 2 * i - 1; j++)\n            {\n                if (j == 1 || j == 2 * i - 1 || i == n)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 26
+        },
+        {
+          "outer": 29,
+          "from": 31,
+          "to": 46
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let s = 1; s <= i - 1; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * (n - i) + 1; j++) {\n    if (j === 1 || j === 2 * (n - i) + 1 || i === 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n\nfor (let i = 2; i <= n; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i - 1; j++) {\n    if (j === 1 || j === 2 * i - 1 || i === n) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 15
+        },
+        {
+          "outer": 18,
+          "from": 19,
+          "to": 30
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= i - 1; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * (n - i) + 1; j++) {\n    if (j === 1 || j === 2 * (n - i) + 1 || i === 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n\nfor (let i = 2; i <= n; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i - 1; j++) {\n    if (j === 1 || j === 2 * i - 1 || i === n) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 15
+        },
+        {
+          "outer": 18,
+          "from": 19,
+          "to": 30
+        }
+      ]
+    }
+  },
+  "30": {
+    "pseudocode-en": {
+      "text": "Algorithm Hexagon\nVariables\n    n, i, s, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n do\n        For s from 1 to n - i do\n            Write(\" \")\n        End For\n        For j from 1 to n + 2 * i - 2 do\n            Write(\"{{char}}\")\n        End For\n        WriteLine()\n    End For\n\n    For i from 1 to n - 1 do\n        For s from 1 to i do\n            Write(\" \")\n        End For\n        For j from 1 to 3 * n - 2 - 2 * i do\n            Write(\"{{char}}\")\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 13
+        },
+        {
+          "outer": 16,
+          "from": 17,
+          "to": 23
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme Hexagon\nVariables\n    n, i, s, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n faire\n        Pour s de 1 à n - i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à n + 2 * i - 2 faire\n            Écrire(\"{{char}}\")\n        FinPour\n        Écrire_ligne()\n    FinPour\n\n    Pour i de 1 à n - 1 faire\n        Pour s de 1 à i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 3 * n - 2 - 2 * i faire\n            Écrire(\"{{char}}\")\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 13
+        },
+        {
+          "outer": 16,
+          "from": 17,
+          "to": 23
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++) {\n            for (int s = 1; s <= n - i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= n + 2 * i - 2; j++) {\n                System.out.print(\"{{char}}\");\n            }\n            System.out.println();\n        }\n\n        for (int i = 1; i <= n - 1; i++) {\n            for (int s = 1; s <= i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 3 * n - 2 - 2 * i; j++) {\n                System.out.print(\"{{char}}\");\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 12
+        },
+        {
+          "outer": 15,
+          "from": 16,
+          "to": 22
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n; i++) {\n        for (int s = 1; s <= n - i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= n + 2 * i - 2; j++) {\n            cout << \"{{char}}\";\n        }\n        cout << endl;\n    }\n\n    for (int i = 1; i <= n - 1; i++) {\n        for (int s = 1; s <= i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 3 * n - 2 - 2 * i; j++) {\n            cout << \"{{char}}\";\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 14
+        },
+        {
+          "outer": 17,
+          "from": 18,
+          "to": 24
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int s = 1; s <= n - i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= n + 2 * i - 2; j++)\n            {\n                Console.Write(\"{{char}}\");\n            }\n            Console.WriteLine();\n        }\n\n        for (int i = 1; i <= n - 1; i++)\n        {\n            for (int s = 1; s <= i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 3 * n - 2 - 2 * i; j++)\n            {\n                Console.Write(\"{{char}}\");\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 19
+        },
+        {
+          "outer": 22,
+          "from": 24,
+          "to": 32
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= n + 2 * i - 2; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= n - 1; i++) {\n  let row = \"\";\n  for (let s = 1; s <= i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 3 * n - 2 - 2 * i; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 11
+        },
+        {
+          "outer": 14,
+          "from": 15,
+          "to": 22
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= n + 2 * i - 2; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= n - 1; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 3 * n - 2 - 2 * i; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 11
+        },
+        {
+          "outer": 14,
+          "from": 15,
+          "to": 22
+        }
+      ]
+    }
+  },
+  "31": {
+    "pseudocode-en": {
+      "text": "Algorithm HollowHexagon\nVariables\n    n, i, s, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n do\n        For s from 1 to n - i do\n            Write(\" \")\n        End For\n        For j from 1 to n + 2 * i - 2 do\n            If j = 1 OR j = n + 2 * i - 2 OR i = 1 Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\n\n    For i from 1 to n - 1 do\n        For s from 1 to i do\n            Write(\" \")\n        End For\n        For j from 1 to 3 * n - 2 - 2 * i do\n            If j = 1 OR j = 3 * n - 2 - 2 * i OR i = n - 1 Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 17
+        },
+        {
+          "outer": 20,
+          "from": 21,
+          "to": 31
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme HollowHexagon\nVariables\n    n, i, s, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n faire\n        Pour s de 1 à n - i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à n + 2 * i - 2 faire\n            Si j = 1 OU j = n + 2 * i - 2 OU i = 1 Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\n\n    Pour i de 1 à n - 1 faire\n        Pour s de 1 à i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 3 * n - 2 - 2 * i faire\n            Si j = 1 OU j = 3 * n - 2 - 2 * i OU i = n - 1 Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 17
+        },
+        {
+          "outer": 20,
+          "from": 21,
+          "to": 31
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++) {\n            for (int s = 1; s <= n - i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= n + 2 * i - 2; j++) {\n                if (j == 1 || j == n + 2 * i - 2 || i == 1) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n\n        for (int i = 1; i <= n - 1; i++) {\n            for (int s = 1; s <= i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 3 * n - 2 - 2 * i; j++) {\n                if (j == 1 || j == 3 * n - 2 - 2 * i || i == n - 1) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 16
+        },
+        {
+          "outer": 19,
+          "from": 20,
+          "to": 30
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n; i++) {\n        for (int s = 1; s <= n - i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= n + 2 * i - 2; j++) {\n            if (j == 1 || j == n + 2 * i - 2 || i == 1) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    for (int i = 1; i <= n - 1; i++) {\n        for (int s = 1; s <= i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 3 * n - 2 - 2 * i; j++) {\n            if (j == 1 || j == 3 * n - 2 - 2 * i || i == n - 1) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 18
+        },
+        {
+          "outer": 21,
+          "from": 22,
+          "to": 32
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int s = 1; s <= n - i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= n + 2 * i - 2; j++)\n            {\n                if (j == 1 || j == n + 2 * i - 2 || i == 1)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n\n        for (int i = 1; i <= n - 1; i++)\n        {\n            for (int s = 1; s <= i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 3 * n - 2 - 2 * i; j++)\n            {\n                if (j == 1 || j == 3 * n - 2 - 2 * i || i == n - 1)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 26
+        },
+        {
+          "outer": 29,
+          "from": 31,
+          "to": 46
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= n + 2 * i - 2; j++) {\n    if (j === 1 || j === n + 2 * i - 2 || i === 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= n - 1; i++) {\n  let row = \"\";\n  for (let s = 1; s <= i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 3 * n - 2 - 2 * i; j++) {\n    if (j === 1 || j === 3 * n - 2 - 2 * i || i === n - 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 15
+        },
+        {
+          "outer": 18,
+          "from": 19,
+          "to": 30
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= n + 2 * i - 2; j++) {\n    if (j === 1 || j === n + 2 * i - 2 || i === 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= n - 1; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 3 * n - 2 - 2 * i; j++) {\n    if (j === 1 || j === 3 * n - 2 - 2 * i || i === n - 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 15
+        },
+        {
+          "outer": 18,
+          "from": 19,
+          "to": 30
+        }
+      ]
+    }
+  },
+  "32": {
+    "pseudocode-en": {
+      "text": "Algorithm UpArrow\nVariables\n    n, i, s, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n + 1 do\n        For s from 1 to n + 1 - i do\n            Write(\" \")\n        End For\n        For j from 1 to 2 * i - 1 do\n            Write(\"{{char}}\")\n        End For\n        WriteLine()\n    End For\n\n    For i from 1 to 3 do\n        For s from 1 to n - 1 do\n            Write(\" \")\n        End For\n        For j from 1 to 3 do\n            Write(\"{{char}}\")\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 13
+        },
+        {
+          "outer": 16,
+          "from": 17,
+          "to": 23
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme UpArrow\nVariables\n    n, i, s, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n + 1 faire\n        Pour s de 1 à n + 1 - i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 2 * i - 1 faire\n            Écrire(\"{{char}}\")\n        FinPour\n        Écrire_ligne()\n    FinPour\n\n    Pour i de 1 à 3 faire\n        Pour s de 1 à n - 1 faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 3 faire\n            Écrire(\"{{char}}\")\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 13
+        },
+        {
+          "outer": 16,
+          "from": 17,
+          "to": 23
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n + 1; i++) {\n            for (int s = 1; s <= n + 1 - i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 2 * i - 1; j++) {\n                System.out.print(\"{{char}}\");\n            }\n            System.out.println();\n        }\n\n        for (int i = 1; i <= 3; i++) {\n            for (int s = 1; s <= n - 1; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 3; j++) {\n                System.out.print(\"{{char}}\");\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 12
+        },
+        {
+          "outer": 15,
+          "from": 16,
+          "to": 22
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n + 1; i++) {\n        for (int s = 1; s <= n + 1 - i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 2 * i - 1; j++) {\n            cout << \"{{char}}\";\n        }\n        cout << endl;\n    }\n\n    for (int i = 1; i <= 3; i++) {\n        for (int s = 1; s <= n - 1; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 3; j++) {\n            cout << \"{{char}}\";\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 14
+        },
+        {
+          "outer": 17,
+          "from": 18,
+          "to": 24
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n + 1; i++)\n        {\n            for (int s = 1; s <= n + 1 - i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 2 * i - 1; j++)\n            {\n                Console.Write(\"{{char}}\");\n            }\n            Console.WriteLine();\n        }\n\n        for (int i = 1; i <= 3; i++)\n        {\n            for (int s = 1; s <= n - 1; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 3; j++)\n            {\n                Console.Write(\"{{char}}\");\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 19
+        },
+        {
+          "outer": 22,
+          "from": 24,
+          "to": 32
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n + 1; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n + 1 - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i - 1; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= 3; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n - 1; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 3; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 11
+        },
+        {
+          "outer": 14,
+          "from": 15,
+          "to": 22
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n + 1; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n + 1 - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i - 1; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= 3; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n - 1; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 3; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 11
+        },
+        {
+          "outer": 14,
+          "from": 15,
+          "to": 22
+        }
+      ]
+    }
+  },
+  "33": {
+    "pseudocode-en": {
+      "text": "Algorithm ChristmasTree\nVariables\n    n, i, s, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n do\n        For s from 1 to n + 2 - i do\n            Write(\" \")\n        End For\n        For j from 1 to 2 * i - 1 do\n            Write(\"{{char}}\")\n        End For\n        WriteLine()\n    End For\n\n    For i from 1 to n do\n        For s from 1 to n + 1 - i do\n            Write(\" \")\n        End For\n        For j from 1 to 2 * i + 1 do\n            Write(\"{{char}}\")\n        End For\n        WriteLine()\n    End For\n\n    For i from 1 to n do\n        For s from 1 to n - i do\n            Write(\" \")\n        End For\n        For j from 1 to 2 * i + 3 do\n            Write(\"{{char}}\")\n        End For\n        WriteLine()\n    End For\n\n    For i from 1 to 2 do\n        For s from 1 to n do\n            Write(\" \")\n        End For\n        For j from 1 to 3 do\n            Write(\"{{char}}\")\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 13
+        },
+        {
+          "outer": 16,
+          "from": 17,
+          "to": 23
+        },
+        {
+          "outer": 26,
+          "from": 27,
+          "to": 33
+        },
+        {
+          "outer": 36,
+          "from": 37,
+          "to": 43
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme ChristmasTree\nVariables\n    n, i, s, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n faire\n        Pour s de 1 à n + 2 - i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 2 * i - 1 faire\n            Écrire(\"{{char}}\")\n        FinPour\n        Écrire_ligne()\n    FinPour\n\n    Pour i de 1 à n faire\n        Pour s de 1 à n + 1 - i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 2 * i + 1 faire\n            Écrire(\"{{char}}\")\n        FinPour\n        Écrire_ligne()\n    FinPour\n\n    Pour i de 1 à n faire\n        Pour s de 1 à n - i faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 2 * i + 3 faire\n            Écrire(\"{{char}}\")\n        FinPour\n        Écrire_ligne()\n    FinPour\n\n    Pour i de 1 à 2 faire\n        Pour s de 1 à n faire\n            Écrire(\" \")\n        FinPour\n        Pour j de 1 à 3 faire\n            Écrire(\"{{char}}\")\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 13
+        },
+        {
+          "outer": 16,
+          "from": 17,
+          "to": 23
+        },
+        {
+          "outer": 26,
+          "from": 27,
+          "to": 33
+        },
+        {
+          "outer": 36,
+          "from": 37,
+          "to": 43
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++) {\n            for (int s = 1; s <= n + 2 - i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 2 * i - 1; j++) {\n                System.out.print(\"{{char}}\");\n            }\n            System.out.println();\n        }\n\n        for (int i = 1; i <= n; i++) {\n            for (int s = 1; s <= n + 1 - i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 2 * i + 1; j++) {\n                System.out.print(\"{{char}}\");\n            }\n            System.out.println();\n        }\n\n        for (int i = 1; i <= n; i++) {\n            for (int s = 1; s <= n - i; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 2 * i + 3; j++) {\n                System.out.print(\"{{char}}\");\n            }\n            System.out.println();\n        }\n\n        for (int i = 1; i <= 2; i++) {\n            for (int s = 1; s <= n; s++) {\n                System.out.print(\" \");\n            }\n            for (int j = 1; j <= 3; j++) {\n                System.out.print(\"{{char}}\");\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 12
+        },
+        {
+          "outer": 15,
+          "from": 16,
+          "to": 22
+        },
+        {
+          "outer": 25,
+          "from": 26,
+          "to": 32
+        },
+        {
+          "outer": 35,
+          "from": 36,
+          "to": 42
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n; i++) {\n        for (int s = 1; s <= n + 2 - i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 2 * i - 1; j++) {\n            cout << \"{{char}}\";\n        }\n        cout << endl;\n    }\n\n    for (int i = 1; i <= n; i++) {\n        for (int s = 1; s <= n + 1 - i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 2 * i + 1; j++) {\n            cout << \"{{char}}\";\n        }\n        cout << endl;\n    }\n\n    for (int i = 1; i <= n; i++) {\n        for (int s = 1; s <= n - i; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 2 * i + 3; j++) {\n            cout << \"{{char}}\";\n        }\n        cout << endl;\n    }\n\n    for (int i = 1; i <= 2; i++) {\n        for (int s = 1; s <= n; s++) {\n            cout << \" \";\n        }\n        for (int j = 1; j <= 3; j++) {\n            cout << \"{{char}}\";\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 14
+        },
+        {
+          "outer": 17,
+          "from": 18,
+          "to": 24
+        },
+        {
+          "outer": 27,
+          "from": 28,
+          "to": 34
+        },
+        {
+          "outer": 37,
+          "from": 38,
+          "to": 44
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int s = 1; s <= n + 2 - i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 2 * i - 1; j++)\n            {\n                Console.Write(\"{{char}}\");\n            }\n            Console.WriteLine();\n        }\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int s = 1; s <= n + 1 - i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 2 * i + 1; j++)\n            {\n                Console.Write(\"{{char}}\");\n            }\n            Console.WriteLine();\n        }\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int s = 1; s <= n - i; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 2 * i + 3; j++)\n            {\n                Console.Write(\"{{char}}\");\n            }\n            Console.WriteLine();\n        }\n\n        for (int i = 1; i <= 2; i++)\n        {\n            for (int s = 1; s <= n; s++)\n            {\n                Console.Write(\" \");\n            }\n            for (int j = 1; j <= 3; j++)\n            {\n                Console.Write(\"{{char}}\");\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 19
+        },
+        {
+          "outer": 22,
+          "from": 24,
+          "to": 32
+        },
+        {
+          "outer": 35,
+          "from": 37,
+          "to": 45
+        },
+        {
+          "outer": 48,
+          "from": 50,
+          "to": 58
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n + 2 - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i - 1; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n + 1 - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i + 1; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i + 3; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= 2; i++) {\n  let row = \"\";\n  for (let s = 1; s <= n; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 3; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 11
+        },
+        {
+          "outer": 14,
+          "from": 15,
+          "to": 22
+        },
+        {
+          "outer": 25,
+          "from": 26,
+          "to": 33
+        },
+        {
+          "outer": 36,
+          "from": 37,
+          "to": 44
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n + 2 - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i - 1; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n + 1 - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i + 1; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n - i; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 2 * i + 3; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n\nfor (let i = 1; i <= 2; i++) {\n  let row: string = \"\";\n  for (let s = 1; s <= n; s++) {\n    row += \" \";\n  }\n  for (let j = 1; j <= 3; j++) {\n    row += \"{{char}}\";\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 11
+        },
+        {
+          "outer": 14,
+          "from": 15,
+          "to": 22
+        },
+        {
+          "outer": 25,
+          "from": 26,
+          "to": 33
+        },
+        {
+          "outer": 36,
+          "from": 37,
+          "to": 44
+        }
+      ]
+    }
+  },
+  "34": {
+    "pseudocode-en": {
+      "text": "Algorithm DiamondinSquare\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to 2 * n - 1 do\n        For j from 1 to 2 * n - 1 do\n            If i = 1 OR i = 2 * n - 1 OR j = 1 OR j = 2 * n - 1 OR i + j = n + 1 OR j - i = n - 1 OR i - j = n - 1 OR i + j = 3 * n - 1 Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme DiamondinSquare\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à 2 * n - 1 faire\n        Pour j de 1 à 2 * n - 1 faire\n            Si i = 1 OU i = 2 * n - 1 OU j = 1 OU j = 2 * n - 1 OU i + j = n + 1 OU j - i = n - 1 OU i - j = n - 1 OU i + j = 3 * n - 1 Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++) {\n            for (int j = 1; j <= 2 * n - 1; j++) {\n                if (i == 1 || i == 2 * n - 1 || j == 1 || j == 2 * n - 1 || i + j == n + 1 || j - i == n - 1 || i - j == n - 1 || i + j == 3 * n - 1) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= 2 * n - 1; i++) {\n        for (int j = 1; j <= 2 * n - 1; j++) {\n            if (i == 1 || i == 2 * n - 1 || j == 1 || j == 2 * n - 1 || i + j == n + 1 || j - i == n - 1 || i - j == n - 1 || i + j == 3 * n - 1) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= 2 * n - 1; i++)\n        {\n            for (int j = 1; j <= 2 * n - 1; j++)\n            {\n                if (i == 1 || i == 2 * n - 1 || j == 1 || j == 2 * n - 1 || i + j == n + 1 || j - i == n - 1 || i - j == n - 1 || i + j == 3 * n - 1)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row = \"\";\n  for (let j = 1; j <= 2 * n - 1; j++) {\n    if (i === 1 || i === 2 * n - 1 || j === 1 || j === 2 * n - 1 || i + j === n + 1 || j - i === n - 1 || i - j === n - 1 || i + j === 3 * n - 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= 2 * n - 1; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= 2 * n - 1; j++) {\n    if (i === 1 || i === 2 * n - 1 || j === 1 || j === 2 * n - 1 || i + j === n + 1 || j - i === n - 1 || i - j === n - 1 || i + j === 3 * n - 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "35": {
+    "pseudocode-en": {
+      "text": "Algorithm SquarewithCross\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n do\n        For j from 1 to n do\n            If i = 1 OR i = n OR j = 1 OR j = n OR i = j OR i + j = n + 1 Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme SquarewithCross\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n faire\n        Pour j de 1 à n faire\n            Si i = 1 OU i = n OU j = 1 OU j = n OU i = j OU i + j = n + 1 Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++) {\n            for (int j = 1; j <= n; j++) {\n                if (i == 1 || i == n || j == 1 || j == n || i == j || i + j == n + 1) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= n; j++) {\n            if (i == 1 || i == n || j == 1 || j == n || i == j || i + j == n + 1) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int j = 1; j <= n; j++)\n            {\n                if (i == 1 || i == n || j == 1 || j == n || i == j || i + j == n + 1)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let j = 1; j <= n; j++) {\n    if (i === 1 || i === n || j === 1 || j === n || i === j || i + j === n + 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= n; j++) {\n    if (i === 1 || i === n || j === 1 || j === n || i === j || i + j === n + 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "36": {
+    "pseudocode-en": {
+      "text": "Algorithm ZPattern\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n do\n        For j from 1 to n do\n            If i = 1 OR i = n OR i + j = n + 1 Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme ZPattern\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n faire\n        Pour j de 1 à n faire\n            Si i = 1 OU i = n OU i + j = n + 1 Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++) {\n            for (int j = 1; j <= n; j++) {\n                if (i == 1 || i == n || i + j == n + 1) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= n; j++) {\n            if (i == 1 || i == n || i + j == n + 1) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int j = 1; j <= n; j++)\n            {\n                if (i == 1 || i == n || i + j == n + 1)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let j = 1; j <= n; j++) {\n    if (i === 1 || i === n || i + j === n + 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= n; j++) {\n    if (i === 1 || i === n || i + j === n + 1) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "37": {
+    "pseudocode-en": {
+      "text": "Algorithm NPattern\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to n do\n        For j from 1 to n do\n            If j = 1 OR j = n OR j = i Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme NPattern\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à n faire\n        Pour j de 1 à n faire\n            Si j = 1 OU j = n OU j = i Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++) {\n            for (int j = 1; j <= n; j++) {\n                if (j == 1 || j == n || j == i) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= n; j++) {\n            if (j == 1 || j == n || j == i) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= n; i++)\n        {\n            for (int j = 1; j <= n; j++)\n            {\n                if (j == 1 || j == n || j == i)\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row = \"\";\n  for (let j = 1; j <= n; j++) {\n    if (j === 1 || j === n || j === i) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= n; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= n; j++) {\n    if (j === 1 || j === n || j === i) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
+  },
+  "38": {
+    "pseudocode-en": {
+      "text": "Algorithm ZigzagWave\nVariables\n    n, i, j : integer\nBegin\n    n ← {{n}}\n    For i from 1 to 3 do\n        For j from 1 to 4 * n + 1 do\n            If (i = 1 AND j mod 4 = 3) OR (i = 2 AND j mod 2 = 0) OR (i = 3 AND j mod 4 = 1) Then\n                Write(\"{{char}}\")\n            Else\n                Write(\" \")\n            End If\n        End For\n        WriteLine()\n    End For\nEnd\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "pseudocode-fr": {
+      "text": "Algorithme ZigzagWave\nVariables\n    n, i, j : entier\nDébut\n    n ← {{n}}\n    Pour i de 1 à 3 faire\n        Pour j de 1 à 4 * n + 1 faire\n            Si (i = 1 ET j mod 4 = 3) OU (i = 2 ET j mod 2 = 0) OU (i = 3 ET j mod 4 = 1) Alors\n                Écrire(\"{{char}}\")\n            Sinon\n                Écrire(\" \")\n            FinSi\n        FinPour\n        Écrire_ligne()\n    FinPour\nFin\n",
+      "lines": [
+        {
+          "outer": 6,
+          "from": 7,
+          "to": 14
+        }
+      ]
+    },
+    "java": {
+      "text": "public class Main {\n    public static void main(String[] args) {\n        int n = {{n}};\n\n        for (int i = 1; i <= 3; i++) {\n            for (int j = 1; j <= 4 * n + 1; j++) {\n                if ((i == 1 && j % 4 == 3) || (i == 2 && j % 2 == 0) || (i == 3 && j % 4 == 1)) {\n                    System.out.print(\"{{char}}\");\n                } else {\n                    System.out.print(\" \");\n                }\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 5,
+          "from": 6,
+          "to": 13
+        }
+      ]
+    },
+    "cpp": {
+      "text": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = {{n}};\n\n    for (int i = 1; i <= 3; i++) {\n        for (int j = 1; j <= 4 * n + 1; j++) {\n            if ((i == 1 && j % 4 == 3) || (i == 2 && j % 2 == 0) || (i == 3 && j % 4 == 1)) {\n                cout << \"{{char}}\";\n            } else {\n                cout << \" \";\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+      "lines": [
+        {
+          "outer": 7,
+          "from": 8,
+          "to": 15
+        }
+      ]
+    },
+    "csharp": {
+      "text": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = {{n}};\n\n        for (int i = 1; i <= 3; i++)\n        {\n            for (int j = 1; j <= 4 * n + 1; j++)\n            {\n                if ((i == 1 && j % 4 == 3) || (i == 2 && j % 2 == 0) || (i == 3 && j % 4 == 1))\n                {\n                    Console.Write(\"{{char}}\");\n                }\n                else\n                {\n                    Console.Write(\" \");\n                }\n            }\n            Console.WriteLine();\n        }\n    }\n}\n",
+      "lines": [
+        {
+          "outer": 9,
+          "from": 11,
+          "to": 22
+        }
+      ]
+    },
+    "javascript": {
+      "text": "const n = {{n}};\n\nfor (let i = 1; i <= 3; i++) {\n  let row = \"\";\n  for (let j = 1; j <= 4 * n + 1; j++) {\n    if ((i === 1 && j % 4 === 3) || (i === 2 && j % 2 === 0) || (i === 3 && j % 4 === 1)) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    },
+    "typescript": {
+      "text": "const n: number = {{n}};\n\nfor (let i = 1; i <= 3; i++) {\n  let row: string = \"\";\n  for (let j = 1; j <= 4 * n + 1; j++) {\n    if ((i === 1 && j % 4 === 3) || (i === 2 && j % 2 === 0) || (i === 3 && j % 4 === 1)) {\n      row += \"{{char}}\";\n    } else {\n      row += \" \";\n    }\n  }\n  console.log(row);\n}\n",
+      "lines": [
+        {
+          "outer": 3,
+          "from": 4,
+          "to": 12
+        }
+      ]
+    }
   }
 }

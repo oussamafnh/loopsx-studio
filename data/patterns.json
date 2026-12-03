@@ -2,7 +2,12 @@
   {
     "id": 1,
     "name": "Square",
+    "nameFr": "Carré",
     "category": "squares",
+    "maxN": 15,
+    "explain": "Row i prints n stars.",
+    "explainFr": "Ligne i : n étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -11,13 +16,17 @@
         "stars": "n",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints n stars."
+    ]
   },
   {
     "id": 2,
     "name": "Hollow Square",
+    "nameFr": "Carré creux",
     "category": "squares",
+    "maxN": 15,
+    "explain": "Row i prints n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely.",
+    "explainFr": "Ligne i : n étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la première et la dernière ligne sont pleines.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -31,13 +40,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely."
+    ]
   },
   {
     "id": 3,
     "name": "Rhombus",
+    "nameFr": "Parallélogramme",
     "category": "rhombus",
+    "maxN": 15,
+    "explain": "Row i prints n − i spaces, then n stars.",
+    "explainFr": "Ligne i : n − i espaces, puis n étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -46,13 +59,17 @@
         "stars": "n",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints n − i spaces, then n stars."
+    ]
   },
   {
     "id": 4,
     "name": "Hollow Rhombus",
+    "nameFr": "Parallélogramme creux",
     "category": "rhombus",
+    "maxN": 15,
+    "explain": "Row i prints n − i spaces, then n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely.",
+    "explainFr": "Ligne i : n − i espaces, puis n étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la première et la dernière ligne sont pleines.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -66,13 +83,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints n − i spaces, then n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely."
+    ]
   },
   {
     "id": 5,
     "name": "Mirrored Rhombus",
+    "nameFr": "Parallélogramme miroir",
     "category": "rhombus",
+    "maxN": 15,
+    "explain": "Row i prints i − 1 spaces, then n stars.",
+    "explainFr": "Ligne i : i − 1 espaces, puis n étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -81,13 +102,17 @@
         "stars": "n",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints i − 1 spaces, then n stars."
+    ]
   },
   {
     "id": 6,
     "name": "Mirrored Hollow Rhombus",
+    "nameFr": "Parallélogramme miroir creux",
     "category": "rhombus",
+    "maxN": 15,
+    "explain": "Row i prints i − 1 spaces, then n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely.",
+    "explainFr": "Ligne i : i − 1 espaces, puis n étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la première et la dernière ligne sont pleines.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -101,13 +126,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints i − 1 spaces, then n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely."
+    ]
   },
   {
     "id": 7,
     "name": "Left Triangle",
+    "nameFr": "Triangle gauche",
     "category": "triangles",
+    "maxN": 15,
+    "explain": "Row i prints i stars.",
+    "explainFr": "Ligne i : i étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -116,13 +145,17 @@
         "stars": "i",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints i stars."
+    ]
   },
   {
     "id": 8,
     "name": "Hollow Left Triangle",
+    "nameFr": "Triangle gauche creux",
     "category": "triangles",
+    "maxN": 15,
+    "explain": "Row i prints i stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely.",
+    "explainFr": "Ligne i : i étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la dernière ligne est pleine.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -135,13 +168,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints i stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely."
+    ]
   },
   {
     "id": 9,
     "name": "Right Triangle",
+    "nameFr": "Triangle droit",
     "category": "triangles",
+    "maxN": 15,
+    "explain": "Row i prints n − i spaces, then i stars.",
+    "explainFr": "Ligne i : n − i espaces, puis i étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -150,13 +187,17 @@
         "stars": "i",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints n − i spaces, then i stars."
+    ]
   },
   {
     "id": 10,
     "name": "Hollow Right Triangle",
+    "nameFr": "Triangle droit creux",
     "category": "triangles",
+    "maxN": 15,
+    "explain": "Row i prints n − i spaces, then i stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely.",
+    "explainFr": "Ligne i : n − i espaces, puis i étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la dernière ligne est pleine.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -169,13 +210,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints n − i spaces, then i stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely."
+    ]
   },
   {
     "id": 11,
     "name": "Inverted Left Triangle",
+    "nameFr": "Triangle gauche inversé",
     "category": "triangles",
+    "maxN": 15,
+    "explain": "Row i prints n − i + 1 stars.",
+    "explainFr": "Ligne i : n − i + 1 étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -184,13 +229,17 @@
         "stars": "n - i + 1",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints n − i + 1 stars."
+    ]
   },
   {
     "id": 12,
     "name": "Hollow Inverted Left Triangle",
+    "nameFr": "Triangle gauche inversé creux",
     "category": "triangles",
+    "maxN": 15,
+    "explain": "Row i prints n − i + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely.",
+    "explainFr": "Ligne i : n − i + 1 étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la première ligne est pleine.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -203,13 +252,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints n − i + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely."
+    ]
   },
   {
     "id": 13,
     "name": "Inverted Right Triangle",
+    "nameFr": "Triangle droit inversé",
     "category": "triangles",
+    "maxN": 15,
+    "explain": "Row i prints i − 1 spaces, then n − i + 1 stars.",
+    "explainFr": "Ligne i : i − 1 espaces, puis n − i + 1 étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -218,13 +271,17 @@
         "stars": "n - i + 1",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints i − 1 spaces, then n − i + 1 stars."
+    ]
   },
   {
     "id": 14,
     "name": "Hollow Inverted Right Triangle",
+    "nameFr": "Triangle droit inversé creux",
     "category": "triangles",
+    "maxN": 15,
+    "explain": "Row i prints i − 1 spaces, then n − i + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely.",
+    "explainFr": "Ligne i : i − 1 espaces, puis n − i + 1 étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la première ligne est pleine.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -237,13 +294,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints i − 1 spaces, then n − i + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely."
+    ]
   },
   {
     "id": 15,
     "name": "Pyramid",
+    "nameFr": "Pyramide",
     "category": "pyramids",
+    "maxN": 15,
+    "explain": "Row i prints n − i spaces, then 2i − 1 stars.",
+    "explainFr": "Ligne i : n − i espaces, puis 2i − 1 étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -252,13 +313,17 @@
         "stars": "2 * i - 1",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints n − i spaces, then 2i − 1 stars."
+    ]
   },
   {
     "id": 16,
     "name": "Hollow Pyramid",
+    "nameFr": "Pyramide creuse",
     "category": "pyramids",
+    "maxN": 15,
+    "explain": "Row i prints n − i spaces, then 2i − 1 stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely.",
+    "explainFr": "Ligne i : n − i espaces, puis 2i − 1 étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la dernière ligne est pleine.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -271,13 +336,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints n − i spaces, then 2i − 1 stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely."
+    ]
   },
   {
     "id": 17,
     "name": "Inverted Pyramid",
+    "nameFr": "Pyramide inversée",
     "category": "pyramids",
+    "maxN": 15,
+    "explain": "Row i prints i − 1 spaces, then 2(n − i) + 1 stars.",
+    "explainFr": "Ligne i : i − 1 espaces, puis 2(n − i) + 1 étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -286,13 +355,17 @@
         "stars": "2 * (n - i) + 1",
         "hollow": null
       }
-    ],
-    "explain": "Row i prints i − 1 spaces, then 2(n − i) + 1 stars."
+    ]
   },
   {
     "id": 18,
     "name": "Inverted Hollow Pyramid",
+    "nameFr": "Pyramide inversée creuse",
     "category": "pyramids",
+    "maxN": 15,
+    "explain": "Row i prints i − 1 spaces, then 2(n − i) + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely.",
+    "explainFr": "Ligne i : i − 1 espaces, puis 2(n − i) + 1 étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile, et la première ligne est pleine.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -305,13 +378,17 @@
           ]
         }
       }
-    ],
-    "explain": "Row i prints i − 1 spaces, then 2(n − i) + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely."
+    ]
   },
   {
     "id": 19,
     "name": "Half Diamond (Right Pascal)",
+    "nameFr": "Demi-losange (Pascal droit)",
     "category": "diamonds",
+    "maxN": 15,
+    "explain": "The top half runs i = 1 to n. Row i prints i stars. The bottom half runs i = 1 to n − 1. Row i prints n − i stars.",
+    "explainFr": "La moitié haute parcourt i = 1 à n. Ligne i : i étoiles. La moitié basse parcourt i = 1 à n − 1. Ligne i : n − i étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -327,13 +404,17 @@
         "stars": "n - i",
         "hollow": null
       }
-    ],
-    "explain": "The top half runs i = 1 to n. Row i prints i stars. The bottom half runs i = 1 to n − 1. Row i prints n − i stars."
+    ]
   },
   {
     "id": 20,
     "name": "Half Diamond (Left Pascal)",
+    "nameFr": "Demi-losange (Pascal gauche)",
     "category": "diamonds",
+    "maxN": 15,
+    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then i stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then n − i stars.",
+    "explainFr": "La moitié haute parcourt i = 1 à n. Ligne i : n − i espaces, puis i étoiles. La moitié basse parcourt i = 1 à n − 1. Ligne i : i espaces, puis n − i étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -349,13 +430,17 @@
         "stars": "n - i",
         "hollow": null
       }
-    ],
-    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then i stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then n − i stars."
+    ]
   },
   {
     "id": 21,
     "name": "Diamond",
+    "nameFr": "Losange",
     "category": "diamonds",
+    "maxN": 15,
+    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then 2i − 1 stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then 2(n − i) − 1 stars.",
+    "explainFr": "La moitié haute parcourt i = 1 à n. Ligne i : n − i espaces, puis 2i − 1 étoiles. La moitié basse parcourt i = 1 à n − 1. Ligne i : i espaces, puis 2(n − i) − 1 étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -371,13 +456,17 @@
         "stars": "2 * (n - i) - 1",
         "hollow": null
       }
-    ],
-    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then 2i − 1 stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then 2(n − i) − 1 stars."
+    ]
   },
   {
     "id": 22,
     "name": "Hollow Diamond",
+    "nameFr": "Losange creux",
     "category": "diamonds",
+    "maxN": 15,
+    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then 2i − 1 stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then 2(n − i) − 1 stars. Only the outline is kept: each row prints just its first and last star.",
+    "explainFr": "La moitié haute parcourt i = 1 à n. Ligne i : n − i espaces, puis 2i − 1 étoiles. La moitié basse parcourt i = 1 à n − 1. Ligne i : i espaces, puis 2(n − i) − 1 étoiles. Seul le contour est conservé : chaque ligne n'affiche que sa première et sa dernière étoile.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -397,13 +486,17 @@
           "full": []
         }
       }
-    ],
-    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then 2i − 1 stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then 2(n − i) − 1 stars. Only the outline is kept: each row prints just its first and last star."
+    ]
   },
   {
     "id": 23,
     "name": "Hourglass",
+    "nameFr": "Sablier",
     "category": "diamonds",
+    "maxN": 15,
+    "explain": "The top half runs i = 1 to n. Row i prints i − 1 spaces, then 2(n − i) + 1 stars. The bottom half runs i = 2 to n. Row i prints n − i spaces, then 2i − 1 stars.",
+    "explainFr": "La moitié haute parcourt i = 1 à n. Ligne i : i − 1 espaces, puis 2(n − i) + 1 étoiles. La moitié basse parcourt i = 2 à n. Ligne i : n − i espaces, puis 2i − 1 étoiles.",
+    "kind": "loops",
     "loops": [
       {
         "from": "1",
@@ -419,7 +512,296 @@
         "stars": "2 * i - 1",
         "hollow": null
       }
-    ],
-    "explain": "The top half runs i = 1 to n. Row i prints i − 1 spaces, then 2(n − i) + 1 stars. The bottom half runs i = 2 to n. Row i prints n − i spaces, then 2i − 1 stars."
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Butterfly",
+    "nameFr": "Papillon",
+    "category": "advanced",
+    "maxN": 10,
+    "explain": "The grid has 2n − 1 rows and 2n columns. In the top half, row i fills its first i and last i cells, so the wings grow until row n. The bottom half mirrors it and the wings shrink again.",
+    "explainFr": "La grille a 2n − 1 lignes et 2n colonnes. Dans la moitié haute, la ligne i remplit les i premières et les i dernières cases : les ailes grandissent jusqu'à la ligne n. La moitié basse est le miroir et les ailes rétrécissent.",
+    "kind": "grid",
+    "rows": "2 * n - 1",
+    "cols": "2 * n",
+    "cond": "(i <= n && (j <= i || j > 2 * n - i)) || (i > n && (j <= 2 * n - i || j > i))"
+  },
+  {
+    "id": 25,
+    "name": "Hollow Butterfly",
+    "nameFr": "Papillon creux",
+    "category": "advanced",
+    "maxN": 10,
+    "explain": "Same grid as the butterfly, but only the outline of the wings is kept: the first and last column, plus the two diagonal edges of each wing.",
+    "explainFr": "Même grille que le papillon, mais seul le contour des ailes est conservé : la première et la dernière colonne, plus les deux bords diagonaux de chaque aile.",
+    "kind": "grid",
+    "rows": "2 * n - 1",
+    "cols": "2 * n",
+    "cond": "(i <= n && (j == 1 || j == i || j == 2 * n - i + 1 || j == 2 * n)) || (i > n && (j == 1 || j == 2 * n - i || j == i + 1 || j == 2 * n))"
+  },
+  {
+    "id": 26,
+    "name": "X Pattern",
+    "nameFr": "Croix en X",
+    "category": "advanced",
+    "maxN": 8,
+    "explain": "A (2n − 1) × (2n − 1) grid. A cell is a star when it sits on one of the two diagonals: j = i or j = 2n − i.",
+    "explainFr": "Grille de (2n − 1) × (2n − 1). Une case est une étoile quand elle est sur l'une des deux diagonales : j = i ou j = 2n − i.",
+    "kind": "grid",
+    "rows": "2 * n - 1",
+    "cols": "2 * n - 1",
+    "cond": "j == i || j == 2 * n - i"
+  },
+  {
+    "id": 27,
+    "name": "Plus Sign",
+    "nameFr": "Signe plus",
+    "category": "advanced",
+    "maxN": 8,
+    "explain": "A (2n − 1) × (2n − 1) grid. A cell is a star when it is in the middle row or in the middle column.",
+    "explainFr": "Grille de (2n − 1) × (2n − 1). Une case est une étoile quand elle est sur la ligne du milieu ou sur la colonne du milieu.",
+    "kind": "grid",
+    "rows": "2 * n - 1",
+    "cols": "2 * n - 1",
+    "cond": "i == n || j == n"
+  },
+  {
+    "id": 28,
+    "name": "Checkerboard",
+    "nameFr": "Damier",
+    "category": "advanced",
+    "maxN": 12,
+    "explain": "An n × n grid. A cell is a star when i + j is even, so stars and spaces alternate in both directions.",
+    "explainFr": "Grille n × n. Une case est une étoile quand i + j est pair : étoiles et espaces alternent dans les deux sens.",
+    "kind": "grid",
+    "rows": "n",
+    "cols": "n",
+    "cond": "(i + j) % 2 == 0"
+  },
+  {
+    "id": 29,
+    "name": "Hollow Hourglass",
+    "nameFr": "Sablier creux",
+    "category": "advanced",
+    "maxN": 12,
+    "explain": "A hollow inverted pyramid on top of a hollow pyramid. Only the outline is kept, and the first and last rows are filled completely.",
+    "explainFr": "Une pyramide creuse inversée posée sur une pyramide creuse. Seul le contour est conservé, et la première et la dernière ligne sont pleines.",
+    "kind": "loops",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "i - 1",
+        "stars": "2 * (n - i) + 1",
+        "hollow": {
+          "full": [
+            "i == 1"
+          ]
+        }
+      },
+      {
+        "from": "2",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "2 * i - 1",
+        "hollow": {
+          "full": [
+            "i == n"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Hexagon",
+    "nameFr": "Hexagone",
+    "category": "advanced",
+    "maxN": 8,
+    "explain": "The top half grows from n stars to 3n − 2 stars, adding two per row. The bottom half shrinks back by two stars per row.",
+    "explainFr": "La moitié haute passe de n étoiles à 3n − 2 étoiles, en ajoutant deux étoiles par ligne. La moitié basse rétrécit de deux étoiles par ligne.",
+    "kind": "loops",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "n + 2 * i - 2",
+        "hollow": null
+      },
+      {
+        "from": "1",
+        "to": "n - 1",
+        "spaces": "i",
+        "stars": "3 * n - 2 - 2 * i",
+        "hollow": null
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Hollow Hexagon",
+    "nameFr": "Hexagone creux",
+    "category": "advanced",
+    "maxN": 8,
+    "explain": "Same shape as the hexagon, but only the outline is kept: each row prints its first and last star, and the top and bottom rows are filled completely.",
+    "explainFr": "Même forme que l'hexagone, mais seul le contour est conservé : chaque ligne affiche sa première et sa dernière étoile, et la première et la dernière ligne sont pleines.",
+    "kind": "loops",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "n + 2 * i - 2",
+        "hollow": {
+          "full": [
+            "i == 1"
+          ]
+        }
+      },
+      {
+        "from": "1",
+        "to": "n - 1",
+        "spaces": "i",
+        "stars": "3 * n - 2 - 2 * i",
+        "hollow": {
+          "full": [
+            "i == n - 1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Up Arrow",
+    "nameFr": "Flèche vers le haut",
+    "category": "advanced",
+    "maxN": 8,
+    "explain": "A pyramid head of n + 1 rows, followed by a stem of three rows that is three stars wide and centered under the tip.",
+    "explainFr": "Une tête en pyramide de n + 1 lignes, suivie d'une tige de trois lignes, large de trois étoiles et centrée sous la pointe.",
+    "kind": "loops",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n + 1",
+        "spaces": "n + 1 - i",
+        "stars": "2 * i - 1",
+        "hollow": null
+      },
+      {
+        "from": "1",
+        "to": "3",
+        "spaces": "n - 1",
+        "stars": "3",
+        "hollow": null
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Christmas Tree",
+    "nameFr": "Sapin de Noël",
+    "category": "advanced",
+    "maxN": 7,
+    "explain": "Three pyramids stacked on top of each other, each one starting two stars wider than the previous one. The spaces before each row keep everything centered, and a two row trunk finishes the tree.",
+    "explainFr": "Trois pyramides empilées, chacune commençant deux étoiles plus large que la précédente. Les espaces avant chaque ligne gardent tout centré, et un tronc de deux lignes termine le sapin.",
+    "kind": "loops",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n + 2 - i",
+        "stars": "2 * i - 1",
+        "hollow": null
+      },
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n + 1 - i",
+        "stars": "2 * i + 1",
+        "hollow": null
+      },
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "2 * i + 3",
+        "hollow": null
+      },
+      {
+        "from": "1",
+        "to": "2",
+        "spaces": "n",
+        "stars": "3",
+        "hollow": null
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Diamond in Square",
+    "nameFr": "Losange dans un carré",
+    "category": "advanced",
+    "maxN": 8,
+    "explain": "A (2n − 1) × (2n − 1) grid. A cell is a star when it is on the border of the square or on one of the four edges of the diamond.",
+    "explainFr": "Grille de (2n − 1) × (2n − 1). Une case est une étoile quand elle est sur le bord du carré ou sur l'une des quatre arêtes du losange.",
+    "kind": "grid",
+    "rows": "2 * n - 1",
+    "cols": "2 * n - 1",
+    "cond": "i == 1 || i == 2 * n - 1 || j == 1 || j == 2 * n - 1 || i + j == n + 1 || j - i == n - 1 || i - j == n - 1 || i + j == 3 * n - 1"
+  },
+  {
+    "id": 35,
+    "name": "Square with Cross",
+    "nameFr": "Carré avec croix",
+    "category": "advanced",
+    "maxN": 14,
+    "explain": "An n × n grid. A cell is a star when it is on the border or on one of the two diagonals.",
+    "explainFr": "Grille n × n. Une case est une étoile quand elle est sur le bord ou sur l'une des deux diagonales.",
+    "kind": "grid",
+    "rows": "n",
+    "cols": "n",
+    "cond": "i == 1 || i == n || j == 1 || j == n || i == j || i + j == n + 1"
+  },
+  {
+    "id": 36,
+    "name": "Z Pattern",
+    "nameFr": "Lettre Z",
+    "category": "advanced",
+    "maxN": 14,
+    "explain": "An n × n grid. A cell is a star in the first row, in the last row, or on the anti-diagonal i + j = n + 1.",
+    "explainFr": "Grille n × n. Une case est une étoile sur la première ligne, sur la dernière ligne, ou sur l'anti-diagonale i + j = n + 1.",
+    "kind": "grid",
+    "rows": "n",
+    "cols": "n",
+    "cond": "i == 1 || i == n || i + j == n + 1"
+  },
+  {
+    "id": 37,
+    "name": "N Pattern",
+    "nameFr": "Lettre N",
+    "category": "advanced",
+    "maxN": 14,
+    "explain": "An n × n grid. A cell is a star in the first column, in the last column, or on the main diagonal j = i.",
+    "explainFr": "Grille n × n. Une case est une étoile sur la première colonne, sur la dernière colonne, ou sur la diagonale principale j = i.",
+    "kind": "grid",
+    "rows": "n",
+    "cols": "n",
+    "cond": "j == 1 || j == n || j == i"
+  },
+  {
+    "id": 38,
+    "name": "Zigzag Wave",
+    "nameFr": "Zigzag",
+    "category": "advanced",
+    "maxN": 8,
+    "explain": "Three rows and 4n + 1 columns. Each column holds one star, and its row follows 3, 2, 1, 2, 3 and so on, which draws a wave.",
+    "explainFr": "Trois lignes et 4n + 1 colonnes. Chaque colonne contient une étoile dont la ligne suit 3, 2, 1, 2, 3 et ainsi de suite, ce qui dessine une vague.",
+    "kind": "grid",
+    "rows": "3",
+    "cols": "4 * n + 1",
+    "cond": "(i == 1 && j % 4 == 3) || (i == 2 && j % 2 == 0) || (i == 3 && j % 4 == 1)"
   }
 ]

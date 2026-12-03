@@ -4,15 +4,18 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "framer-motion";
 import { CodeBlock } from "./code-block";
 import { TLink } from "./transition";
-import { renderPattern, type Loop } from "@/lib/render";
+import { useI18n } from "./i18n";
+import { renderPattern } from "@/lib/render";
 import type { CodeEntry } from "@/lib/languages";
+import type { Pattern } from "@/lib/patterns";
 import { cn } from "@/lib/cn";
 
-export type DemoItem = { id: number; name: string; loops: Loop[]; code: CodeEntry };
+export type DemoItem = { pattern: Pattern; code: CodeEntry };
 
 const N = 5;
 
 export function MiniDemo({ items }: { items: DemoItem[] }) {
+  const { t, name } = useI18n();
   const reduced = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { margin: "-80px" });
@@ -20,7 +23,7 @@ export function MiniDemo({ items }: { items: DemoItem[] }) {
   const [step, setStep] = useState(0);
   const item = items[index];
 
-  const rows = useMemo(() => renderPattern(item.loops, N, "*"), [item]);
+  const rows = useMemo(() => renderPattern(item.pattern, N, "*"), [item]);
   const text = useMemo(() => item.code.text.replace("{{n}}", String(N)).replaceAll("{{char}}", "*"), [item]);
 
   useEffect(() => {
@@ -60,12 +63,12 @@ export function MiniDemo({ items }: { items: DemoItem[] }) {
           <div className="hidden items-center gap-1.5 sm:flex">
             {items.map((it, i) => (
               <span
-                key={it.id}
-                className={cn("h-1 rounded-full transition-all duration-500", i === index ? "w-6 bg-accent" : "w-2 bg-line-strong")}
+                key={it.pattern.id}
+                className={cn("h-1 transition-all duration-500", i === index ? "w-6 bg-accent" : "w-2 bg-line-strong")}
               />
             ))}
           </div>
-          <span className="label text-fg">{item.name}</span>
+          <span className="label text-fg">{name(item.pattern)}</span>
         </div>
       </div>
 
@@ -73,7 +76,7 @@ export function MiniDemo({ items }: { items: DemoItem[] }) {
         <CodeBlock text={text} codeKey="javascript" marks={item.code.lines} active={active} className="h-[330px]" />
         <div className="relative flex min-h-[220px] flex-col border-t border-line bg-bg/40 md:border-l md:border-t-0">
           <div className="flex items-center justify-between px-5 pt-4">
-            <span className="label">Output</span>
+            <span className="label">{t("demo.output")}</span>
             <span className="label normal-case">n = {N}</span>
           </div>
           <div className="flex flex-1 items-center justify-center px-5 py-6">
@@ -83,11 +86,11 @@ export function MiniDemo({ items }: { items: DemoItem[] }) {
           </div>
           <div className="flex justify-end border-t border-line px-5 py-3">
             <TLink
-              href={`/pattern/${item.id}`}
-              label={item.name}
+              href={`/pattern/${item.pattern.id}`}
+              label={name(item.pattern)}
               className="group inline-flex items-center gap-2 text-[13px] font-medium text-fg"
             >
-              Open this pattern
+              {t("demo.open")}
               <svg
                 viewBox="0 0 24 24"
                 width="14"
