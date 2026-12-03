@@ -1,0 +1,425 @@
+[
+  {
+    "id": 1,
+    "name": "Square",
+    "category": "squares",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": null,
+        "stars": "n",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints n stars."
+  },
+  {
+    "id": 2,
+    "name": "Hollow Square",
+    "category": "squares",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": null,
+        "stars": "n",
+        "hollow": {
+          "full": [
+            "i == 1",
+            "i == n"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely."
+  },
+  {
+    "id": 3,
+    "name": "Rhombus",
+    "category": "rhombus",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "n",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints n − i spaces, then n stars."
+  },
+  {
+    "id": 4,
+    "name": "Hollow Rhombus",
+    "category": "rhombus",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "n",
+        "hollow": {
+          "full": [
+            "i == 1",
+            "i == n"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints n − i spaces, then n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely."
+  },
+  {
+    "id": 5,
+    "name": "Mirrored Rhombus",
+    "category": "rhombus",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "i - 1",
+        "stars": "n",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints i − 1 spaces, then n stars."
+  },
+  {
+    "id": 6,
+    "name": "Mirrored Hollow Rhombus",
+    "category": "rhombus",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "i - 1",
+        "stars": "n",
+        "hollow": {
+          "full": [
+            "i == 1",
+            "i == n"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints i − 1 spaces, then n stars. Only the outline is kept: each row prints just its first and last star, and the first and last rows are filled completely."
+  },
+  {
+    "id": 7,
+    "name": "Left Triangle",
+    "category": "triangles",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": null,
+        "stars": "i",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints i stars."
+  },
+  {
+    "id": 8,
+    "name": "Hollow Left Triangle",
+    "category": "triangles",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": null,
+        "stars": "i",
+        "hollow": {
+          "full": [
+            "i == n"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints i stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely."
+  },
+  {
+    "id": 9,
+    "name": "Right Triangle",
+    "category": "triangles",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "i",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints n − i spaces, then i stars."
+  },
+  {
+    "id": 10,
+    "name": "Hollow Right Triangle",
+    "category": "triangles",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "i",
+        "hollow": {
+          "full": [
+            "i == n"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints n − i spaces, then i stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely."
+  },
+  {
+    "id": 11,
+    "name": "Inverted Left Triangle",
+    "category": "triangles",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": null,
+        "stars": "n - i + 1",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints n − i + 1 stars."
+  },
+  {
+    "id": 12,
+    "name": "Hollow Inverted Left Triangle",
+    "category": "triangles",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": null,
+        "stars": "n - i + 1",
+        "hollow": {
+          "full": [
+            "i == 1"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints n − i + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely."
+  },
+  {
+    "id": 13,
+    "name": "Inverted Right Triangle",
+    "category": "triangles",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "i - 1",
+        "stars": "n - i + 1",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints i − 1 spaces, then n − i + 1 stars."
+  },
+  {
+    "id": 14,
+    "name": "Hollow Inverted Right Triangle",
+    "category": "triangles",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "i - 1",
+        "stars": "n - i + 1",
+        "hollow": {
+          "full": [
+            "i == 1"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints i − 1 spaces, then n − i + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely."
+  },
+  {
+    "id": 15,
+    "name": "Pyramid",
+    "category": "pyramids",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "2 * i - 1",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints n − i spaces, then 2i − 1 stars."
+  },
+  {
+    "id": 16,
+    "name": "Hollow Pyramid",
+    "category": "pyramids",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "2 * i - 1",
+        "hollow": {
+          "full": [
+            "i == n"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints n − i spaces, then 2i − 1 stars. Only the outline is kept: each row prints just its first and last star, and the last row is filled completely."
+  },
+  {
+    "id": 17,
+    "name": "Inverted Pyramid",
+    "category": "pyramids",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "i - 1",
+        "stars": "2 * (n - i) + 1",
+        "hollow": null
+      }
+    ],
+    "explain": "Row i prints i − 1 spaces, then 2(n − i) + 1 stars."
+  },
+  {
+    "id": 18,
+    "name": "Inverted Hollow Pyramid",
+    "category": "pyramids",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "i - 1",
+        "stars": "2 * (n - i) + 1",
+        "hollow": {
+          "full": [
+            "i == 1"
+          ]
+        }
+      }
+    ],
+    "explain": "Row i prints i − 1 spaces, then 2(n − i) + 1 stars. Only the outline is kept: each row prints just its first and last star, and the first row is filled completely."
+  },
+  {
+    "id": 19,
+    "name": "Half Diamond (Right Pascal)",
+    "category": "diamonds",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": null,
+        "stars": "i",
+        "hollow": null
+      },
+      {
+        "from": "1",
+        "to": "n - 1",
+        "spaces": null,
+        "stars": "n - i",
+        "hollow": null
+      }
+    ],
+    "explain": "The top half runs i = 1 to n. Row i prints i stars. The bottom half runs i = 1 to n − 1. Row i prints n − i stars."
+  },
+  {
+    "id": 20,
+    "name": "Half Diamond (Left Pascal)",
+    "category": "diamonds",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "i",
+        "hollow": null
+      },
+      {
+        "from": "1",
+        "to": "n - 1",
+        "spaces": "i",
+        "stars": "n - i",
+        "hollow": null
+      }
+    ],
+    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then i stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then n − i stars."
+  },
+  {
+    "id": 21,
+    "name": "Diamond",
+    "category": "diamonds",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "2 * i - 1",
+        "hollow": null
+      },
+      {
+        "from": "1",
+        "to": "n - 1",
+        "spaces": "i",
+        "stars": "2 * (n - i) - 1",
+        "hollow": null
+      }
+    ],
+    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then 2i − 1 stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then 2(n − i) − 1 stars."
+  },
+  {
+    "id": 22,
+    "name": "Hollow Diamond",
+    "category": "diamonds",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "2 * i - 1",
+        "hollow": {
+          "full": []
+        }
+      },
+      {
+        "from": "1",
+        "to": "n - 1",
+        "spaces": "i",
+        "stars": "2 * (n - i) - 1",
+        "hollow": {
+          "full": []
+        }
+      }
+    ],
+    "explain": "The top half runs i = 1 to n. Row i prints n − i spaces, then 2i − 1 stars. The bottom half runs i = 1 to n − 1. Row i prints i spaces, then 2(n − i) − 1 stars. Only the outline is kept: each row prints just its first and last star."
+  },
+  {
+    "id": 23,
+    "name": "Hourglass",
+    "category": "diamonds",
+    "loops": [
+      {
+        "from": "1",
+        "to": "n",
+        "spaces": "i - 1",
+        "stars": "2 * (n - i) + 1",
+        "hollow": null
+      },
+      {
+        "from": "2",
+        "to": "n",
+        "spaces": "n - i",
+        "stars": "2 * i - 1",
+        "hollow": null
+      }
+    ],
+    "explain": "The top half runs i = 1 to n. Row i prints i − 1 spaces, then 2(n − i) + 1 stars. The bottom half runs i = 2 to n. Row i prints n − i spaces, then 2i − 1 stars."
+  }
+]
